@@ -1,0 +1,78 @@
+body {
+    margin: 0; padding: 0;
+    font-family: 'Segoe UI', sans-serif;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(270deg, #1a1a2e, #16213e, #0f3460, #1a1a2e);
+    background-size: 800% 800%;
+    animation: gradientAnimation 15s ease infinite;
+    overflow: hidden;
+}
+
+@keyframes gradientAnimation {
+    0% {background-position: 0% 50%;}
+    50% {background-position: 100% 50%;}
+    100% {background-position: 0% 50%;}
+}
+
+.card {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    padding: 40px;
+    border-radius: 25px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+    text-align: center;
+    width: 300px;
+    color: white;
+    z-index: 1;
+}
+
+.avatar {
+    width: 130px; height: 130px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #4e4e6a;
+    margin-bottom: 15px;
+}
+
+.social-links { margin-top: 20px; display: flex; justify-content: center; gap: 15px; }
+
+.social-links a {
+    font-size: 25px;
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.zalo-link {
+    width: 30px; height: 30px;
+    border: 2px solid white;
+    border-radius: 50%;
+    font-weight: bold;
+    font-size: 16px !important;
+}
+
+.social-links a:hover { color: #4cc9f0; transform: scale(1.3); border-color: #4cc9f0; }
+
+.floating-icons i {
+    position: absolute;
+    color: rgba(255, 255, 255, 0.2);
+    font-size: 20px;
+    animation: float 10s infinite linear;
+}
+
+@keyframes float {
+    0% { transform: translateY(100vh) rotate(0deg); opacity: 0; }
+    50% { opacity: 1; }
+    100% { transform: translateY(-10vh) rotate(360deg); opacity: 0; }
+}
+
+.floating-icons i:nth-child(1) { left: 10%; animation-delay: 0s; }
+.floating-icons i:nth-child(2) { left: 35%; animation-delay: 3s; }
+.floating-icons i:nth-child(3) { left: 65%; animation-delay: 6s; }
+.floating-icons i:nth-child(4) { left: 90%; animation-delay: 9s; }
